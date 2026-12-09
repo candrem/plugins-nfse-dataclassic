@@ -1,0 +1,15 @@
+{
+  "_comentario": "MODELO: clientes já conferidos pelo CNPJ do tomador. Comece vazio ou com o exemplo abaixo trocado pelos seus dados. É só referência: SEMPRE reconfirme o CNPJ na pesquisa de clientes do Dataclassic antes de lançar. Campos: codigo (Dataclassic), nome, fantasia, cnpj (só dígitos), pasta (subpasta das notas), prefixoHistorico, anexarPdf (true/false), contrato (nº/ano, opcional), obs.",
+  "clientes": [
+    {
+      "codigo": "00000000",
+      "nome": "MUNICIPIO DE EXEMPLO",
+      "fantasia": "PREFEITURA MUNICIPAL DE EXEMPLO",
+      "cnpj": "11111111000111",
+      "pasta": "Exemplo",
+      "prefixoHistorico": "MUNICIPIO DE EXEMPLO",
+      "anexarPdf": true,
+      "contrato": "1/2026"
+    }
+  ]
+}

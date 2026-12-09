@@ -1,0 +1,12 @@
+{
+  "_comentario": "MODELO: troque pelos dados da SUA empresa. Uma entrada por empresa emitente (prestador da NFS-e). 'codigo' = código da empresa no Dataclassic; 'cnpj' só dígitos; 'sufixo' entra no nº do título (<nº nota>/<ano><sufixo>); 'pastaEmissao' = início do nome da subpasta da empresa na pasta das notas emitidas (opcional).",
+  "empresas": [
+    {
+      "codigo": "00",
+      "nome": "MINHA EMPRESA LTDA",
+      "cnpj": "00000000000000",
+      "sufixo": "A",
+      "pastaEmissao": "Minha Empresa"
+    }
+  ]
+}

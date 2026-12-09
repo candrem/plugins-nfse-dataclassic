@@ -1,0 +1,17 @@
+{
+  "name": "nfse-dataclassic",
+  "owner": { "name": "candrem" },
+  "metadata": {
+    "description": "Plugin do Claude Code para lançar NFS-e no Dataclassic",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "lancamento-nfse-dataclassic",
+      "source": "./plugins/lancamento-nfse-dataclassic",
+      "description": "Lançamento de NFS-e no Contas a Receber 04010 do Dataclassic, configurável para qualquer empresa.",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "_comentario": "MODELO: configuração da SUA empresa no 04010. Preencha antes do primeiro lote. Os códigos abaixo são exemplos e precisam ser trocados pelos do seu plano de contas e centros de custo.",
+  "pastaNotasEmitidas": "<caminho da pasta onde ficam as NFS-e emitidas, ex. \\\\servidor\\financeiro\\NFS-e\\Exercicio 2026>",
+  "pastaLogs": "<pasta onde guardar os logs e prints de conferência>",
+  "vencimentoDias": 30,
+  "aliquotaIrrf": 4.8,
+  "descontos": "IRRF retido entra como desconto; ISS não (ajuste em references/regras.md se a sua regra for outra)",
+  "cabecalho": {
+    "situacao": "Titulo Ativo",
+    "parcelas": 1,
+    "tipoDoc": "16",
+    "planoContas": "<código do plano de contas>",
+    "centro": "<código do centro de custo>",
+    "subcentro": "<código do subcentro>",
+    "vendedor": "0000",
+    "previsao": "Nao",
+    "recebimento": "Em Aberto"
+  }
+}

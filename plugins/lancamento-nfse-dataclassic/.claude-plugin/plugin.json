@@ -1,0 +1,7 @@
+{
+  "name": "lancamento-nfse-dataclassic",
+  "version": "1.0.0",
+  "description": "Lançamento de NFS-e no Contas a Receber 04010 do Dataclassic: leitura dos PDFs/XML, plano do lote, checagem de duplicidade, conferência e relatório de fechamento. Configurável para qualquer empresa.",
+  "author": { "name": "candrem" },
+  "keywords": ["nfs-e", "dataclassic", "contas a receber", "notas fiscais"]
+}
